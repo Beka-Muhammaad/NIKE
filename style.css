@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+    background-color: #9B9B9B;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.nav {
+    background-color: #322E41;
+}
+
+.nav__box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav__list {
+    display: flex;
+}
+
+.nav__link {
+    padding: 25px;
+    display: block;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #fff;
+    transition: 0.5s;
+}
+
+.nav__link:hover {
+    color: #D47300;
+    background-color: #fff;
+    transition: 0.5s;
+    transform: translateY(5px);
+}
+
+.nav__link:active {
+    background-color: red;
+    color: rgb(0, 255, 0);
+}
+
+.intro {
+    height: 500px;
+    background-image: url(./Images/IntroBg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro__title {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 100%;
+    color: #fff;
+}
+
+.intro__text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 100%;
+    color: #fff;
+}
+
+.intro__text span {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 100%;
+    color: black;
+}
+
+.box {
+    display: flex;
+    gap: 30px;
+    transform: translateY(-37px);
+}
+
+.card__left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 540px;
+    height: 467px;
+    background-color: #fff;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.left__title {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 100%;
+    color: #2C2A2A;
+}
+
+.left__text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #9B9B9B;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    width: 255px;
+    height: 218px;
+    background-color: #fff;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.card__right {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.right__title {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 6px;
+    color: #2C2A2A;
+}
+
+.right__text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    text-align: center;
+    color: #9B9B9B;
+}
+
+.footer {
+    background-color: #322E41;
+    padding: 40px 0;
+}
+
+.footer__box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer__form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 350px;
+    width: 100%;
+}
+
+.footer__input,
+.footer__textarea {
+    border: none;
+    outline: none;
+    padding: 9px 0 9px 10px;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    border-radius: 6px;
+}
+
+.footer__textarea {
+    padding: 10px 0 58px 10px;
+    resize: none;
+}
+
+.footer__input::placeholder,
+.footer__textarea::placeholder {
+    color: #9B9B9B;
+}
+
+.footer__button {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    background-color: #544294;
+    border: none;
+    cursor: pointer;
+    padding: 9px 0;
+    border-radius: 6px;
+    color: #fff;
+}
+
+.footer__info {
+    display: flex;
+    gap: 73px;
+}
+
+.footer__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer__link {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #fff;
+    transition: 0.3s;
+}
+.footer__link:hover{
+    color: #D47300;
+    transition: 0.3s;
+}
